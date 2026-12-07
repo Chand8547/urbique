@@ -3,7 +3,7 @@
  * Theme setup for Urbique.
  *
  * @package Urbique
- * @author  Chand Parvani <chandparvani93@gmail.com>
+ * @author  Chand Parvani <chandparvani@example.com>
  */
 
 if ( ! function_exists( 'urbique_setup' ) ) {

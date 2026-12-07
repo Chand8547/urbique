@@ -1,9 +1,11 @@
+
+
 === Urbique ===
 Contributors: chandparvani
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -18,7 +20,7 @@ The theme is built with WordPress core blocks and does not require a companion p
 == Theme author ==
 
 Author: Chand Parvani
-Email: chandparvani93@gmail.com
+Email: chandparvani@example.com
 
 == Features ==
 
@@ -29,7 +31,7 @@ Email: chandparvani93@gmail.com
 * Seven reusable block patterns for common studio website sections.
 * After Hours and Quiet Minimal style variations.
 * Responsive layouts and reduced-motion support.
-* Translation-ready strings and text domain.
+* Translation-ready strings using the urbique text domain.
 
 == Installation ==
 
@@ -47,7 +49,6 @@ Email: chandparvani93@gmail.com
 * Insert and customize the included patterns from the block inserter.
 * Select After Hours or Quiet Minimal from Styles in the Site Editor.
 
-
 == Resources ==
 
 * Urbique screenshot: Copyright 2026 Chand Parvani. License: GPLv2 or later.
@@ -60,6 +61,11 @@ Email: chandparvani93@gmail.com
 Urbique does not collect, store, or transmit personal user data. The theme does not include analytics, tracking scripts, or external services that send user information to third parties.
 
 == Changelog ==
+
+= 1.0.6 =
+* Updated author email to a placeholder email address for directory review.
+* Ensured user-facing PHP pattern strings are translation-ready.
+* Verified translation strings use the urbique text domain.
 
 = 1.0.5 =
 * Refined block pattern layouts and markup.
